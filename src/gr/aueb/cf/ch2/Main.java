@@ -1,7 +1,4 @@
-package gr.aueb.cf;
-
-import org.w3c.dom.ls.LSOutput;
-
+package gr.aueb.cf.ch2;
 public class Main {
     public static void main(String[] args) {
         int a = 5;
